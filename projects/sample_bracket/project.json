@@ -1,0 +1,27 @@
+{
+  "project_name": "sample_bracket",
+  "part_name": "sample_bracket",
+  "status": "draft",
+  "unit": "mm",
+  "source_model": "cad_models.parts.sample_bracket",
+  "default_export_formats": ["step", "stl"],
+  "references": [
+    {
+      "type": "sketch",
+      "path": "references/sketches/2026-05-05_rough_dimensions.png",
+      "description": "Initial hand-drawn sketch with rough dimensions (placeholder — file not yet provided)"
+    },
+    {
+      "type": "photo",
+      "path": "references/images/2026-05-05_existing_part_front.jpg",
+      "description": "Reference photo of the existing part this bracket replaces (placeholder)"
+    }
+  ],
+  "review_images": [],
+  "notes": [
+    "Dimensions are provisional until confirmed against the production fixture.",
+    "Hole position should be reviewed before manufacturing.",
+    "All values in millimetres unless explicitly noted."
+  ],
+  "created_at": "2026-05-05"
+}

@@ -1,0 +1,8 @@
+# Runtime dependencies. Pin tighter once a known-good combination is verified.
+# CadQuery on Windows is easiest to install via conda/mamba (cadquery + ocp).
+# pip install is supported but may need a working OCP wheel for the platform.
+cadquery>=2.4
+
+# Development dependencies (also exposed via `pip install .[dev]`)
+pytest>=8
+ruff>=0.4

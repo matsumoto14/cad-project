@@ -216,3 +216,20 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# CAD outputs — generated artefacts; the source of truth is the code in src/.
+# Keep the directory layout (.gitkeep) but ignore the artefacts themselves.
+outputs/**/*
+!outputs/**/
+!outputs/**/.gitkeep
+
+# Per-project exports are generated artefacts, same rule as outputs/.
+# References (references/) and review history (review/) ARE tracked — they are
+# inputs/records of the design conversation, not generated outputs.
+projects/*/exports/**/*
+!projects/*/exports/**/
+!projects/*/exports/**/.gitkeep
+
+# Local Claude Code overrides — per-user, not for sharing.
+.claude/settings.local.json
+

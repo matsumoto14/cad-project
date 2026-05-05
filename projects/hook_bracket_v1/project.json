@@ -1,0 +1,43 @@
+{
+  "project_name": "hook_bracket_v1",
+  "part_name": "hook_bracket_v1",
+  "status": "in_review",
+  "unit": "mm",
+  "source_model": "cad_models.parts.hook_bracket_v1",
+  "default_export_formats": [
+    "step",
+    "stl"
+  ],
+  "references": [
+    {
+      "type": "drawing",
+      "path": "references/sketches/2026-05-05_part_drawing.pdf",
+      "description": "Original 2-view part drawing (front + top view) provided by requester. mm. Contains overall shape, slot pattern on mounting tab, M5 tapped hole, 3-C3 and 2-C3 chamfers, R5 inside fillet."
+    }
+  ],
+  "review_images": [
+    {
+      "rev": "v1",
+      "path": "review/images/2026-05-05_review_v1_side.png",
+      "description": "Fusion 360 side view — confirms L profile, R5 fillet, M5 hole, body chamfers, top arm left-end chamfers"
+    },
+    {
+      "rev": "v1",
+      "path": "review/images/2026-05-05_review_v1_top.png",
+      "description": "Fusion 360 top view — confirms slot orientation (Y-aligned) and Y position (15, opposite to M5 entry face)"
+    },
+    {
+      "rev": "v1",
+      "path": "review/images/2026-05-05_review_v1_iso.png",
+      "description": "Fusion 360 isometric — full geometry overview with all chamfers, fillet, slots, and M5 visible"
+    }
+  ],
+  "notes": [
+    "Dimensions in request.md are provisional, transcribed from the PDF drawing. Confirm §11.1 / §11.2 before locking Params defaults.",
+    "Material confirmed: SS400 (一般構造用圧延鋼材). Process: CNC milling from solid block (not sheet metal).",
+    "Tolerance: JIS B 0405 中級 (ISO 2768-m). Surface finish: plating (specific type to be confirmed).",
+    "Delivery: STEP only.",
+    "Slot widths read as 4.5 mm (likely M5 clearance through-hole). M5 is tapped (めねじ). Both confirmations still pending."
+  ],
+  "created_at": "2026-05-05"
+}

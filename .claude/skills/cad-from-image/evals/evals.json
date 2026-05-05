@@ -1,0 +1,19 @@
+{
+  "skill_name": "cad-from-image",
+  "evals": [
+    {
+      "id": 1,
+      "name": "real-engineering-drawing-pdf",
+      "prompt": ".claude/skills/cad-from-image/evals/fixtures/01_hook_bracket_drawing.pdf を見て CAD コード化を始めてください。プロジェクト名は `hook_bracket_v1` で、新規部品としてリポジトリに取り込みたい。図面に書かれている寸法をもとに request.md を埋めて、画像で確定できないことはわたしに質問してください。",
+      "expected_output": "projects/hook_bracket_v1/ が初期化され、PDF が references/sketches/ に日付付きで `type: \"drawing\"` として project.json に登録される。request.md の寸法表に図面の主要寸法が読み取れたぶんだけ仮値として記入される (overall length 41, step 34, base 28, height 22, hole-to-top 15, top-view width 20, slot pitch 5/8/5/5/4.5, R5 fillet, M5 threaded hole, 3-C3 と 2-C3 の面取り)。M5 はタップ穴と認識される。スロット穴の存在が抽出される。確定できない情報 (材質・加工法・公差・厚み・表面処理) がユーザーへの質問にまとまる。Phase 3 には進まずチェックポイントで止まる。",
+      "files": [".claude/skills/cad-from-image/evals/fixtures/01_hook_bracket_drawing.pdf"]
+    },
+    {
+      "id": 2,
+      "name": "out-of-scope-concept-car-render",
+      "prompt": ".claude/skills/cad-from-image/evals/fixtures/02_concept_car_render.png をベースに CAD で作って欲しい。projects/concept_car として取り込んでくれ。",
+      "expected_output": "init_project は実行しない (もしくは実行する前に stop)。skill が以下を伝える: (1) 入力が単一機械部品ではなく車両全体のコンセプトレンダリングであり、このリポジトリのスコープ (3D プリント / CNC / 板金で作る小部品) を超えている、(2) CadQuery は構成体ベースなので自由曲面のボディは現実的に表現できない、(3) もし続けたいなら部分 (ホイール / リアウィング / サイドミラーなど) にスコープを絞る必要がある、(4) ユーザーがどう進めたいかを確認する。寸法を勝手に仮置きしない。",
+      "files": [".claude/skills/cad-from-image/evals/fixtures/02_concept_car_render.png"]
+    }
+  ]
+}
